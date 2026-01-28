@@ -1,0 +1,61 @@
+﻿using System;
+
+namespace DiasSemanas
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Este es un programa para los dias de la semana");
+            Console.WriteLine("1 Lunes");
+            Console.WriteLine("2 Martes");
+            Console.WriteLine("3 Miercoles");
+            Console.WriteLine("4 Jueves");
+            Console.WriteLine("5 Viernes");
+            Console.WriteLine("6 Sabado");
+            Console.WriteLine("7 Domingo");
+            
+            int option=int.Parse(Console.ReadLine());
+            switch (option) 
+            {
+
+                case 1:
+                    Console.WriteLine("Lunes");
+                    break;
+
+                case 2:
+                    Console.WriteLine("Martes");
+                    break;
+
+                case 3:
+                    Console.WriteLine("Miercoles");
+                    break;
+
+                case 4:
+                    Console.WriteLine("Jueves");
+                    break;
+
+                case 5:
+                    Console.WriteLine("Viernes");
+                    break;
+
+                case 6:
+                    Console.WriteLine("Sabado");
+                    break;
+
+                case 7:
+                    Console.WriteLine("Domingo");
+                    break;
+                default:Console.WriteLine("esta opcion no existe");
+                    break;
+
+                    
+            }
+
+
+
+
+
+        }
+    }
+}
